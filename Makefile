@@ -25,7 +25,7 @@ build:
 	cargo build --release
 
 run:
-	./target/release/axum-monolithic-boilerplate
+	./target/release/axum-rust-monolithic-boilerplate
 
 docker:
 	docker compose up --build

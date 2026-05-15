@@ -87,7 +87,7 @@ This runs formatting, Clippy, and tests.
 
 ```bash
 cargo build --release
-./target/release/axum-monolithic-boilerplate
+./target/release/axum-rust-monolithic-boilerplate
 ```
 
 ## Docker

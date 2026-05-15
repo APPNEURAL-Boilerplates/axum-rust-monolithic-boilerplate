@@ -14,7 +14,7 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
-COPY --from=builder /app/target/release/axum-monolithic-boilerplate /usr/local/bin/api
+COPY --from=builder /app/target/release/axum-rust-monolithic-boilerplate /usr/local/bin/api
 
 ENV APP_ENV=production \
     APP_HOST=0.0.0.0 \

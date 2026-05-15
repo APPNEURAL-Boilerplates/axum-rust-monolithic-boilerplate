@@ -30,7 +30,7 @@ async fn root_returns_metadata() {
 
     let body = json_body(response).await;
     assert_eq!(body["ok"], true);
-    assert_eq!(body["data"]["name"], "axum-monolithic-boilerplate");
+    assert_eq!(body["data"]["name"], "axum-rust-monolithic-boilerplate");
 }
 
 #[tokio::test]
