@@ -1,0 +1,34 @@
+### Root
+GET http://localhost:8080/
+
+### Health
+GET http://localhost:8080/health
+
+### API Health
+GET http://localhost:8080/api/v1/health
+
+### List users
+GET http://localhost:8080/api/v1/users
+
+### Create user
+POST http://localhost:8080/api/v1/users
+Content-Type: application/json
+
+{
+  "name": "Ada Lovelace",
+  "email": "ada@example.com"
+}
+
+### Get user
+GET http://localhost:8080/api/v1/users/demo-user
+
+### Update user
+PATCH http://localhost:8080/api/v1/users/demo-user
+Content-Type: application/json
+
+{
+  "name": "Updated Demo User"
+}
+
+### Delete user
+DELETE http://localhost:8080/api/v1/users/demo-user
