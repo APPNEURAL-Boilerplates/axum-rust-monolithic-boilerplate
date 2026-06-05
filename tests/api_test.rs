@@ -4,7 +4,7 @@ use axum::{
     http::{Request, StatusCode},
     response::Response,
 };
-use axum_monolithic_boilerplate::{app::build_app, config::AppConfig, state::AppState};
+use axum_rust_monolithic_boilerplate::{app::build_app, config::AppConfig, state::AppState};
 use serde_json::{Value, json};
 use tower::ServiceExt;
 

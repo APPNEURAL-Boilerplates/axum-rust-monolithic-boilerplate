@@ -1,4 +1,4 @@
-use axum_monolithic_boilerplate::{app::build_app, config::AppConfig, state::AppState};
+use axum_rust_monolithic_boilerplate::{app::build_app, config::AppConfig, state::AppState};
 use tracing_subscriber::{EnvFilter, fmt};
 
 #[tokio::main]
